@@ -1,0 +1,89 @@
+{
+  "actions": [],
+  "autoname": "naming_series:",
+  "creation": "2026-03-28 00:00:00.000000",
+  "doctype": "DocType",
+  "engine": "InnoDB",
+  "field_order": [
+    "naming_series",
+    "identity",
+    "violation_type",
+    "confidence",
+    "violation_time",
+    "image"
+  ],
+  "fields": [
+    {
+      "fieldname": "naming_series",
+      "fieldtype": "Select",
+      "label": "Series",
+      "options": "PPEV-.YYYY.-.MM.-.DD.-.###"
+    },
+    {
+      "fieldname": "identity",
+      "fieldtype": "Data",
+      "label": "Identity",
+      "in_list_view": 1,
+      "in_standard_filter": 1,
+      "bold": 1
+    },
+    {
+      "fieldname": "violation_type",
+      "fieldtype": "Select",
+      "label": "Violation Type",
+      "options": "No Helmet\nNo Vest\nNo Helmet & No Vest",
+      "in_list_view": 1,
+      "in_standard_filter": 1
+    },
+    {
+      "fieldname": "confidence",
+      "fieldtype": "Float",
+      "label": "Confidence",
+      "precision": "4",
+      "description": "Detection confidence score (0–1)"
+    },
+    {
+      "fieldname": "violation_time",
+      "fieldtype": "Datetime",
+      "label": "Violation Time",
+      "in_list_view": 1,
+      "reqd": 1
+    },
+    {
+      "fieldname": "image",
+      "fieldtype": "Attach Image",
+      "label": "Snapshot"
+    }
+  ],
+  "links": [],
+  "modified": "2026-03-28 00:00:00.000000",
+  "modified_by": "Administrator",
+  "module": "PPE Monitor",
+  "name": "PPE Violation",
+  "naming_rule": "By \"Naming Series\" field",
+  "owner": "Administrator",
+  "permissions": [
+    {
+      "create": 1,
+      "delete": 1,
+      "email": 1,
+      "export": 1,
+      "print": 1,
+      "read": 1,
+      "report": 1,
+      "role": "System Manager",
+      "share": 1,
+      "write": 1
+    },
+    {
+      "create": 0,
+      "delete": 0,
+      "read": 1,
+      "report": 1,
+      "role": "All"
+    }
+  ],
+  "sort_field": "violation_time",
+  "sort_order": "DESC",
+  "track_changes": 1
+}
